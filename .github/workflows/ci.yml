@@ -10,4 +10,4 @@ concurrency:
   cancel-in-progress: true
 jobs:
   ci:
-    uses: edithatogo/repository-standards/.github/workflows/typst-ci.yml@d4103c813707fc3346d18bf2206d44c593904a1b # main
+    uses: edithatogo/repository-standards/.github/workflows/typst-ci.yml@a7370685d174a10c9512fe84c9a3ffb9fca3ca1a # main
